@@ -1,0 +1,52 @@
+{
+  "name": "ripitoo-core-engines",
+  "version": "1.0.0",
+  "description": "Zero-dependency client-side utility engines extracted from Ripitoo.com: calculators, converters, validators, formatters, analyzers, generators, locale helpers, tax/GST rules, and Schema.org builders.",
+  "type": "module",
+  "main": "./src/engines/index.js",
+  "exports": {
+    ".": "./src/engines/index.js",
+    "./calculator": "./src/engines/calculator-engine.js",
+    "./converter": "./src/engines/converter-engine.js",
+    "./generator": "./src/engines/generator-engine.js",
+    "./validator": "./src/engines/validator-engine.js",
+    "./formatter": "./src/engines/formatter-engine.js",
+    "./analyzer": "./src/engines/analyzer-engine.js",
+    "./file": "./src/engines/file-engine.js",
+    "./media": "./src/engines/media-engine.js",
+    "./locale": "./src/engines/locale-engine.js",
+    "./formula-rules": "./src/engines/formula-rules-engine.js",
+    "./live-data": "./src/engines/live-data-engine.js",
+    "./seo-page": "./src/engines/seo-page-engine.js",
+    "./currency": "./src/currency.js",
+    "./format-engine": "./src/format-engine.js",
+    "./schema": "./src/schema.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/harishraokathala/ripitoo-core-engines.git"
+  },
+  "homepage": "https://ripitoo.com",
+  "keywords": [
+    "ripitoo",
+    "utilities",
+    "calculator",
+    "converter",
+    "validator",
+    "formatter",
+    "gst",
+    "income-tax",
+    "schema-org",
+    "zero-dependency",
+    "browser",
+    "esm"
+  ],
+  "author": "Harish Rao Kathala (Ripitoo)",
+  "license": "MIT"
+}
