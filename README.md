@@ -1,5 +1,9 @@
 # ripitoo-core-engines
 
+[![CI](https://github.com/harishraokathala/ripitoo-core-engines/actions/workflows/ci.yml/badge.svg)](https://github.com/harishraokathala/ripitoo-core-engines/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+![Node.js >= 20](https://img.shields.io/badge/node-%3E%3D20.0.0-brightgreen.svg)
+
 Zero-dependency ES module utility engines extracted from **[Ripitoo.com](https://ripitoo.com)** — a free, privacy-first web utilities platform.
 
 These 12 reusable engines power client-side calculations, conversions, validation, formatting, analysis, generation, locale formatting, tax/GST rule evaluation, and Schema.org JSON-LD generation directly in the browser or Node.js.
