@@ -1,11 +1,26 @@
 {
   "name": "ripitoo-core-engines",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Zero-dependency client-side utility engines extracted from Ripitoo.com: calculators, converters, validators, formatters, analyzers, generators, locale helpers, tax/GST rules, and Schema.org builders.",
   "type": "module",
   "main": "./src/engines/index.js",
+  "types": "./types/index.d.ts",
+  "files": [
+    "src",
+    "types",
+    "site.config.js",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
   "exports": {
-    ".": "./src/engines/index.js",
+    ".": {
+      "types": "./types/index.d.ts",
+      "default": "./src/engines/index.js"
+    },
     "./calculator": "./src/engines/calculator-engine.js",
     "./converter": "./src/engines/converter-engine.js",
     "./generator": "./src/engines/generator-engine.js",
@@ -31,6 +46,9 @@
   "repository": {
     "type": "git",
     "url": "https://github.com/harishraokathala/ripitoo-core-engines.git"
+  },
+  "bugs": {
+    "url": "https://github.com/harishraokathala/ripitoo-core-engines/issues"
   },
   "homepage": "https://ripitoo.com",
   "keywords": [

@@ -56,7 +56,9 @@ export const liveDataEngine = {
   },
 
   isOnline() {
-    return typeof navigator !== 'undefined' ? navigator.onLine : true;
+    return typeof navigator !== 'undefined' && typeof navigator.onLine === 'boolean'
+      ? navigator.onLine
+      : true;
   }
 };
 
